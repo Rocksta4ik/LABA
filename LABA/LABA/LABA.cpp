@@ -1,19 +1,23 @@
 ﻿#include <iostream>
 using namespace std;
 
-int q(int* a, int* b)
+void calc (int *a, int *b, int *sum, int *diff)
 {
-	*a = *a + 1;
-	*b = *b + 1;
-	return *a;
+	*sum = *a + *b;
+	*diff = *a - *b;
 }
 
 int main()
 {
 	int a;
 	int b;
+	int sum;
+	int diff;
+	
 	cin >> a >> b;
-	q(&a, &b);
-	cout << a << " " << b;
+
+	calc(&a, &b, &sum, &diff);
+	cout << "Sum = " << sum << endl;
+	cout << "Diff = " << diff << endl;
 	return 0;
 }
