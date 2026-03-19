@@ -16,5 +16,8 @@ int main()
 	
 	cin >> a >> b;
 
-	
+	calc(&a, &b, &sum, &diff);
+	cout << "Sum = " << sum << endl;
+	cout << "Diff = " << diff << endl;
+	return 0;
 }
