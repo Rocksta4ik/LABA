@@ -9,5 +9,12 @@ void calc (int *a, int *b, int *sum, int *diff)
 
 int main()
 {
+	int a;
+	int b;
+	int sum;
+	int diff;
+	
+	cin >> a >> b;
+
 	
 }
